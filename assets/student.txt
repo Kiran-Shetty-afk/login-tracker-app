@@ -1,0 +1,3 @@
+Richa Patel,101,450
+Amit Shah,102,420
+Neha Jain,103,470
